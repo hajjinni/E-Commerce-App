@@ -12,7 +12,6 @@ A RESTful backend API for an E-Commerce application built using **Node.js**, **E
 - Product Reviews
 - Search & Filtering
 - Password Reset
-- Payment Integration (Braintree/Razorpay Ready)
 
 ## Tech Stack
 
@@ -61,7 +60,3 @@ http://localhost:8000/api
 
 - Backend: Render
 - Database: MongoDB Atlas
-
-## Author
-
-**Your Name**
